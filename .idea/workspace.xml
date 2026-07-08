@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="37928759-4adf-46d8-8ee8-239f5cc6f3b2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/config/RestApiClimaProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/config/RestTemplateConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/controllers/climas/ClimaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/dto/alertas/AlertaRespuestaSolicitud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/dto/climas/ClimaActualCreacion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/dto/climas/Current.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/models/entities/Alerta.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/models/entities/ClimaActual.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/models/entities/Email.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/GeneradorID.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/alertas/AlertaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/alertas/impl/AlertaRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/climas/ClimaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/climas/impl/ClimaRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/schedulers/ClimaScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/alertas/AlertaServices.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/alertas/impl/AlertaServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/climas/ClimaService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/climas/impl/ClimaServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/email/EmailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clima-service/src/main/java/ar/edu/utn/frba/ddsi/clima/services/email/impl/EmailServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/ClimaServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/config/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/controllers/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/dto/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/exceptions/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/models/entities/gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/models/repositories/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/localidades/LocalidadRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/repositories/localidades/impl/LocalidadRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/java/ar/edu/utn/frba/ddsi/clima/services/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/src/test/java/ar/edu/utn/frba/ddsi/clima/DonacionesServiceApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/DonacionesServiceApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/config/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/controllers/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/dto/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/exceptions/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/models/entities/gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/models/repositories/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/java/ar/edu/utn/frba/ddsi/donaciones/services/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/donaciones-service/src/test/java/ar/edu/utn/frba/ddsi/donaciones/DonacionesServiceApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Fcancelleri&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/dds-utn/2026-tpa-template.git&quot;,
+    &quot;accountId&quot;: &quot;40f7e626-c5de-480a-bdef-d43fda68860c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3G8KrWhVTFWkYroXMthtzUOt0TB" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.ClimaServiceApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/fcanc/OneDrive/UTN/TERCER AÑO/DISEÑO DE SISTEMAS/ClimaAlert",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\fcanc\OneDrive\UTN\TERCER AÑO\DISEÑO DE SISTEMAS\ClimaAlert" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="ClimaAlert" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="ClimaAlert" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="37928759-4adf-46d8-8ee8-239f5cc6f3b2" name="Changes" comment="" />
+      <created>1783347954748</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783347954748</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
